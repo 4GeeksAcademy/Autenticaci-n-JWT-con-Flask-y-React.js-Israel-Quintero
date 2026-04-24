@@ -1,0 +1,330 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Miranda+Sans:ital,wght@1,400..700&display=swap');
+.imagenNav{
+    width: 175px;
+    height: 40px;
+    margin-left: 20px;
+}
+
+
+h1{
+    font-family: "Miranda Sans";
+
+}
+
+p{
+        font-family: "Miranda Sans";
+ 
+}
+
+label{
+            font-family: "Miranda Sans";
+
+}
+
+.carousel-inner{
+    width: 50%;
+    margin: auto;
+}
+
+.carousel {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.carousel-item img {
+  width: 100%;
+  height: 90vh;      /* se adapta a pantalla */
+  object-fit: cover;
+}
+
+.card{
+    border: 0;
+    border-radius: px;
+}
+
+
+
+/* <!-- HTML !-->
+<button class="button-28" role="button">Button 28</button> */
+
+
+.button-28 {
+  appearance: none;
+  background-color: transparent;
+  border: 2px solid #1A1A1A;
+  border-radius: 15px;
+  box-sizing: border-box;
+  color: #3B3B3B;
+  cursor: pointer;
+  display: inline-block;
+  font-family: Roobert,-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol";
+  font-size: 16px;
+  font-weight: 600;
+  line-height: normal;
+  margin: 0;
+  min-height: 30px;
+  min-width: 0;
+  outline: none;
+  padding: 16px 24px;
+  text-align: center;
+  text-decoration: none;
+  transition: all 300ms cubic-bezier(.23, 1, 0.32, 1);
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  width: 100%;
+  will-change: transform;
+}
+
+.button-28:disabled {
+  pointer-events: none;
+}
+
+.button-28:hover {
+  color: #fff;
+  background-color: #1A1A1A;
+  box-shadow: rgba(0, 0, 0, 0.25) 0 8px 15px;
+  transform: translateY(-2px);
+}
+
+.button-28:active {
+  box-shadow: none;
+  transform: translateY(0);
+}
+
+.usuario{
+margin-right: 50px;
+}
+
+
+/* .imagenGrid{
+
+} */
+
+
+/* body{ display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #0f0f0f;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+  */
+
+
+.hover-underline {
+  font-size: 2rem;
+  color: #ffffff;
+  position: relative;
+  display: inline-block;
+}
+
+.hover-underline::after,
+.hover-underline::before {
+  content: '';
+  position: absolute;
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(to right, #ff0000, #00ffff);
+  bottom: -5px;
+  left: 0;
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 0.4s ease-out;
+}
+
+.hover-underline::before {
+  top: -5px;
+  transform-origin: left;
+}
+
+.hover-underline:hover::after,
+.hover-underline:hover::before {
+  transform: scaleX(1);
+}
+
+
+
+/* CUBE CSS EFFECTS  */
+
+/* CUBE CSS EFFECTS */
+
+* {
+	margin: 0;
+	padding: 0;
+}
+
+body {
+	background: black;
+}
+
+/* ANIMACIÓN */
+@keyframes animate {
+	0% {
+		filter: hue-rotate(0deg);
+	}
+	100% {
+		filter: hue-rotate(360deg);
+	}
+}
+
+.container {
+	position: relative;   
+	margin: 80px auto;    
+	transform: skewY(-20deg);
+	animation: animate 5s linear infinite;
+	width: fit-content;  
+  
+}
+
+
+/* CUBE BASE */
+.container .cube {
+	position: relative;
+	z-index: 2;
+  margin-top: 150px;
+  
+}
+
+
+
+/* POSICIÓN DE CUBOS */
+.container .cube:nth-child(2) {
+	z-index: 1;
+	transform: translate(-60px, -60px);
+}
+
+.container .cube:nth-child(3) {
+	z-index: 3;
+	transform: translate(60px, 60px);
+}
+
+/* COLUMNAS INTERNAS */
+.container .cube div {
+	position: absolute;
+	display: flex;
+	flex-direction: column;
+	gap: 30px;
+	transform: translate(calc(-70px * var(--x)), calc(-60px * var(--y)));
+}
+
+/* CUADRADOS */
+.container .cube div span {
+	position: relative;
+	display: flex;
+	width: 50px;
+	height: 50px;
+	background: #dcdcdc;
+	z-index: calc(1 * var(--i));
+	transition: 1.5s;
+}
+
+/* HOVER */
+.container .cube div span:hover {
+	transition: 0s;
+	background: #ef4149;
+	filter: drop-shadow(0 0 30px #ef4149);
+}
+
+/* BEFORE y AFTER en hover */
+.container .cube div span:hover::before,
+.container .cube div span:hover::after {
+	transition: 0s;
+	background: #ef4149;
+}
+
+/* CARA IZQUIERDA */
+.container .cube div span::before {
+	content: "";
+	position: absolute;
+	left: -40px;
+	width: 40px;
+	height: 100%;
+	background: #fff;
+	transform-origin: right;
+	transform: skewY(45deg);
+	transition: 1.5s;
+}
+
+/* CARA SUPERIOR */
+.container .cube div span::after {
+	content: "";
+	position: absolute;
+	top: -40px;
+	left: 0;
+	width: 100%;
+	height: 40px;
+	background: #f2f2f2;
+	transform-origin: bottom;
+	transform: skewX(45deg);
+	transition: 1.5s;
+}
+
+@keyframes rotate3d {
+    0% {
+        transform: rotateX(0) rotateY(0);
+    }
+    25% {
+        transform: rotateX(90deg) rotateY(90deg);
+    }
+    50% {
+        transform: rotateX(180deg) rotateY(180deg);
+    }
+    75% {
+        transform: rotateX(270deg) rotateY(270deg);
+    }
+    100% {
+        transform: rotateX(360deg) rotateY(360deg);
+    }
+}
+
+@media (max-width: 768px) {
+    .box-card {
+        width: 150px;
+        height: 150px;
+    }}
+
+
+.transmision {
+  position: relative;
+  overflow: hidden; /* importante para que no se salga */
+}
+
+.transmision:hover::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background-image: url("https://64.media.tumblr.com/da60c13b478dda09ab90c27e880983b8/tumblr_nd4pwdPKdc1tun3l0o1_1280.gif");
+  background-size: cover;
+  background-repeat: no-repeat;
+
+  mix-blend-mode: screen;
+  opacity: 1; /* 🔥 más fuerte */
+
+  animation: glitchMove 0.4s infinite linear; /* movimiento constante */
+
+  pointer-events: none;
+}
+
+/* movimiento tipo interferencia */
+@keyframes glitchMove {
+  0%   { transform: translate(0, 0); }
+  20%  { transform: translate(-2px, 2px); }
+  40%  { transform: translate(2px, -2px); }
+  60%  { transform: translate(-1px, 1px); }
+  80%  { transform: translate(1px, -1px); }
+  100% { transform: translate(0, 0); }
+}
+
+
+.hover-img{
+    transition: transform .2s; /* Animation */
+
+}
+
+.hover-img:hover{
+  transform: scale(1.1)
+}
